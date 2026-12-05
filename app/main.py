@@ -17,6 +17,14 @@ def health():
     return {"provider": provider.name}
 
 
+@app.get("/api/example", response_model=Analysis)
+def example():
+    """A recorded analysis shown on first load, so the page opens in a working state."""
+    from .providers import DemoProvider
+    d = DemoProvider().diagnose(b"", "image/png", "headphones")
+    return Analysis(diagnosis=d, impacts=impact.impacts(d, 79), provider="example")
+
+
 @app.post("/api/analyze", response_model=Analysis)
 async def analyze(photo: UploadFile = File(...), note: str = Form(""), replacement_cost: float = Form(0)):
     if photo.content_type not in TYPES:

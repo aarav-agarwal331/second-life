@@ -3,52 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Second Life: don't trash it yet</title>
+<title>Second Life</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>Second Life</h1>
-  <p class="tag">Snap the thing you're about to throw away. Get the best way to keep it out of the landfill.</p>
-  <span id="provider" class="pill"></span>
+<header class="band top">
+  <div class="brand">
+    <h1>Second Life</h1>
+    <p>Photograph what you're about to throw out. Get the fix, the better home, or the right bin, and see what each choice saves.</p>
+  </div>
+  <dl class="totals" aria-label="Your totals">
+    <div><dt>Items saved</dt><dd id="sItems">0</dd></div>
+    <div><dt>Kept from landfill</dt><dd><span id="sKg">0</span><small>kg</small></dd></div>
+    <div><dt>CO₂e avoided</dt><dd><span id="sCo2">0</span><small>kg</small></dd></div>
+    <div><dt>Money saved</dt><dd id="sUsd">$0</dd></div>
+  </dl>
 </header>
 
-<main>
-  <section class="card" id="capture">
-    <label class="drop" id="drop">
-      <input type="file" id="photo" accept="image/*" capture="environment" hidden>
-      <img id="preview" alt="" hidden>
-      <span id="dropText">📷 Take or choose a photo</span>
+<main class="band work">
+  <section class="tag" aria-label="Your item">
+    <span class="hole" aria-hidden="true"></span>
+    <label class="photo" for="photo">
+      <input type="file" id="photo" accept="image/*" capture="environment">
+      <img id="preview" alt="">
+      <span id="dropText">Tap to take or choose a photo</span>
     </label>
-    <input id="note" maxlength="300" placeholder="Anything we can't see? e.g. 'left ear stopped working'">
-    <label class="row">What would a new one cost? $<input id="cost" type="number" min="0" step="1" value="0"></label>
+    <label class="field" for="note">What we can't see <input id="note" maxlength="300" placeholder="Left ear stopped working"></label>
+    <label class="field" for="cost">Price of a new one <span class="money"><span>$</span><input id="cost" type="number" min="0" step="1" value="79" inputmode="numeric"></span></label>
     <button id="go" disabled>Find its second life</button>
     <p id="status" role="status"></p>
+    <p class="model" id="provider"></p>
   </section>
 
-  <section id="result" hidden>
-    <div class="card">
-      <h2 id="item"></h2>
-      <p id="condition"></p>
-      <p id="hazards" class="warn" hidden></p>
-    </div>
+  <section class="result" aria-live="polite">
+    <p class="example" id="exampleNote">Example: what you'd see for a pair of cracked headphones.</p>
+    <h2 id="item"></h2>
+    <p id="condition" class="condition"></p>
+    <p id="hazards" class="hazard" hidden></p>
+
+    <h3>What each choice saves, in kg CO₂e</h3>
+    <div class="chart" id="chart"></div>
+
     <div id="routes"></div>
-  </section>
-
-  <section class="card" id="ledger">
-    <h2>Your impact</h2>
-    <div class="stats">
-      <div><b id="sItems">0</b><span>items saved</span></div>
-      <div><b id="sKg">0</b><span>kg kept from landfill</span></div>
-      <div><b id="sCo2">0</b><span>kg CO₂e avoided</span></div>
-      <div><b id="sUsd">$0</b><span>saved</span></div>
-    </div>
-    <p id="equiv" class="muted"></p>
-    <ul id="recent"></ul>
   </section>
 </main>
 
-<footer class="muted">Impact numbers are estimates from published material factors (US EPA WARM and product life-cycle studies), for comparing options, not for carbon accounting.</footer>
+<section class="band ledger">
+  <div>
+    <h2>Your record</h2>
+    <p id="equiv">Log a choice with "I'll do this" and your totals build up here.</p>
+  </div>
+  <ol id="recent"></ol>
+</section>
+
+<footer class="band foot">CO₂e figures come from fixed material factors (US EPA WARM and product life-cycle studies) applied to the model's weight and material estimate. They're for comparing choices, not carbon accounting.</footer>
 <script src="app.js"></script>
 </body>
 </html>
