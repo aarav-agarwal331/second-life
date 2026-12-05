@@ -1,0 +1,13 @@
+{"item":"Denim jeans with a torn inner thigh","confidence":0.93,"est_weight_kg":0.6,
+ "materials":[{"material":"textiles","fraction":0.97},{"material":"steel","fraction":0.03}],
+ "condition":"Fabric worn through on the inner thigh; rest of the denim is solid.",
+ "likely_fault":"Abrasion tear from thighs rubbing",
+ "hazards":[],
+ "routes":[
+  {"kind":"repair","title":"Darn or patch the thigh from the inside","feasibility":"moderate","est_cost_usd":5,"time_minutes":45,
+   "steps":["Trim loose threads around the hole","Cut a denim or iron-on patch 2 cm larger than the worn area","Pin it inside the leg","Stitch back and forth across the area by machine or with a running stitch by hand"],
+   "where":"At home, a tailor, or a repair café","safety_note":""},
+  {"kind":"repurpose","title":"Cut into shorts or a tote bag","feasibility":"easy","est_cost_usd":0,"time_minutes":30,
+   "steps":["Cut the legs above the tear","Fold and hem, or leave raw for a frayed edge"],"where":"At home","safety_note":""},
+  {"kind":"recycle","title":"Textile recycling drop-off","feasibility":"easy","est_cost_usd":0,"time_minutes":15,
+   "steps":["Wash and dry","Bag separately from donations","Use a textile recycling bin or a retailer take-back program"],"where":"Textile recycling bin or clothing-store take-back program","safety_note":""}]}

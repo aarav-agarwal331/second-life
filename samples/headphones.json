@@ -1,0 +1,14 @@
+{"item":"Over-ear Bluetooth headphones with a cracked headband","confidence":0.88,"est_weight_kg":0.26,
+ "materials":[{"material":"electronics","fraction":0.45},{"material":"plastic","fraction":0.4},{"material":"steel","fraction":0.1},{"material":"textiles","fraction":0.05}],
+ "condition":"The plastic headband is cracked near the left hinge; ear cushions are flaking.",
+ "likely_fault":"Broken headband hinge, electronics probably still work",
+ "hazards":["lithium-ion battery"],
+ "routes":[
+  {"kind":"repair","title":"Splint the hinge and replace the ear cushions","feasibility":"easy","est_cost_usd":14,"time_minutes":40,
+   "steps":["Confirm they still pair and play on both sides","Clean the crack with isopropyl alcohol","Glue with two-part epoxy and clamp for 24 hours, or fit a 3D-printed hinge bracket","Search the model number plus 'ear pads' and swap the cushions (they twist or clip off)"],
+   "where":"At home, or a local repair café","safety_note":"Keep glue and heat away from the battery inside the ear cup."},
+  {"kind":"resell","title":"Sell as 'for parts or repair'","feasibility":"easy","est_cost_usd":0,"time_minutes":15,
+   "steps":["Photograph the crack honestly","List on a resale marketplace in the 'for parts' condition","Ship in a padded mailer"],"where":"Online resale marketplace","safety_note":""},
+  {"kind":"recycle","title":"Drop off as e-waste","feasibility":"easy","est_cost_usd":0,"time_minutes":20,
+   "steps":["Do not put in the curbside bin","Tape over the charging port","Take to an electronics retailer take-back bin or municipal e-waste day"],
+   "where":"Electronics store take-back bin or municipal e-waste event","safety_note":"Lithium batteries can start fires in garbage trucks; never trash them."}]}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Life: don't trash it yet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Second Life</h1>
+  <p class="tag">Snap the thing you're about to throw away. Get the best way to keep it out of the landfill.</p>
+  <span id="provider" class="pill"></span>
+</header>
+
+<main>
+  <section class="card" id="capture">
+    <label class="drop" id="drop">
+      <input type="file" id="photo" accept="image/*" capture="environment" hidden>
+      <img id="preview" alt="" hidden>
+      <span id="dropText">📷 Take or choose a photo</span>
+    </label>
+    <input id="note" maxlength="300" placeholder="Anything we can't see? e.g. 'left ear stopped working'">
+    <label class="row">What would a new one cost? $<input id="cost" type="number" min="0" step="1" value="0"></label>
+    <button id="go" disabled>Find its second life</button>
+    <p id="status" role="status"></p>
+  </section>
+
+  <section id="result" hidden>
+    <div class="card">
+      <h2 id="item"></h2>
+      <p id="condition"></p>
+      <p id="hazards" class="warn" hidden></p>
+    </div>
+    <div id="routes"></div>
+  </section>
+
+  <section class="card" id="ledger">
+    <h2>Your impact</h2>
+    <div class="stats">
+      <div><b id="sItems">0</b><span>items saved</span></div>
+      <div><b id="sKg">0</b><span>kg kept from landfill</span></div>
+      <div><b id="sCo2">0</b><span>kg CO₂e avoided</span></div>
+      <div><b id="sUsd">$0</b><span>saved</span></div>
+    </div>
+    <p id="equiv" class="muted"></p>
+    <ul id="recent"></ul>
+  </section>
+</main>
+
+<footer class="muted">Impact numbers are estimates from published material factors (US EPA WARM and product life-cycle studies), for comparing options, not for carbon accounting.</footer>
+<script src="app.js"></script>
+</body>
+</html>

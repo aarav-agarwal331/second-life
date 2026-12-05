@@ -1,0 +1,13 @@
+{"item":"Desk lamp with a flickering bulb socket","confidence":0.8,"est_weight_kg":1.1,
+ "materials":[{"material":"steel","fraction":0.55},{"material":"plastic","fraction":0.25},{"material":"electronics","fraction":0.15},{"material":"glass","fraction":0.05}],
+ "condition":"Body and arm look intact; owner reports flickering.",
+ "likely_fault":"Loose or worn socket, or a frayed cord near the base",
+ "hazards":["mains electricity"],
+ "routes":[
+  {"kind":"repair","title":"Replace the socket and cord","feasibility":"moderate","est_cost_usd":10,"time_minutes":45,
+   "steps":["Unplug it and try a new LED bulb first","Unscrew the socket shell and check wire connections","Buy a matching lamp socket kit from a hardware store","Wire hot to brass and neutral to silver, then reassemble"],
+   "where":"At home with an adult, or a repair café","safety_note":"Always unplug before opening. If unsure, have a repair café volunteer do the wiring."},
+  {"kind":"donate","title":"Donate with a note about the flicker","feasibility":"easy","est_cost_usd":0,"time_minutes":20,
+   "steps":["Tape a note saying 'socket needs repair'","Drop at a reuse store that accepts small appliances"],"where":"Thrift or reuse store","safety_note":""},
+  {"kind":"recycle","title":"Scrap metal and e-waste","feasibility":"easy","est_cost_usd":0,"time_minutes":20,
+   "steps":["Remove the bulb","Take the lamp to a scrap metal or e-waste drop-off"],"where":"Municipal recycling center","safety_note":""}]}
