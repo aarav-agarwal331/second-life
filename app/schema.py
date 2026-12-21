@@ -19,7 +19,7 @@ class Route(BaseModel):
     est_cost_usd: float = Field(description="Typical out-of-pocket cost, 0 if free")
     time_minutes: int
     steps: list[str] = Field(description="3-6 concrete steps a teenager could follow")
-    where: str = Field(description="Kind of place or service that handles this, e.g. 'repair café', 'curbside bin', 'Best Buy e-waste drop-off'. No made-up business names.")
+    where: str = Field(description="Kind of place or service that handles this, e.g. 'repair café', 'curbside bin', 'electronics store e-waste drop-off'. No made-up business names.")
     safety_note: str = Field(description="Empty string if none. Mention batteries, mains power, sharp edges, chemicals.")
 
 

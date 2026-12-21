@@ -3,7 +3,7 @@
 > Paste each section into the matching Devpost field. Fill in the [brackets] yourself.
 
 **Project name:** Second Life
-**Tagline (≤200 chars):** Snap the thing you're about to throw away. Second Life finds the best way to keep it out of the landfill — repair steps, reuse, or the right recycling — and shows the CO₂ you saved.
+**Tagline (≤200 chars):** Snap the thing you're about to throw away. Second Life finds the best way to keep it out of the landfill (repair steps, reuse, or the right recycling) and shows the CO₂ you saved.
 **Track:** Theme: Rethinking Waste
 **Built with:** python, fastapi, pydantic, sqlite, javascript, html, css, claude, anthropic, ollama
 **Links:** GitHub repo [URL] · Demo video [YouTube URL]
@@ -22,7 +22,7 @@ Take a photo of something you're about to throw away. Second Life identifies it,
 - AI disclosure: we used Claude (Anthropic) as a coding assistant while building, and Claude/Ollama models power the photo analysis.
 
 ## Challenges we ran into
-- Keeping the impact numbers honest. Our first idea was to ask the model for CO₂ figures, but those came out inconsistent. Moving the math into code made results repeatable and explainable.
+- Keeping the impact numbers honest. A CO₂ figure written by a language model can't be checked, so we kept the model to what it's good at (recognising the item and its materials) and put every impact number in plain, tested code.
 - Safety: repair advice for electronics can be dangerous, so the model must flag batteries and mains power, and never suggest opening sealed batteries.
 - [Add one of your own, e.g. getting the local model to return valid JSON.]
 
@@ -39,7 +39,7 @@ The waste hierarchy in practice: recycling is the second-to-last resort, and mos
 - A shared household or classroom leaderboard.
 
 ## Theme track: the waste problem & how we'd measure success
-Durable household items are thrown away while still fixable, because people lack a fast, trustworthy answer at the moment of disposal. Their embodied carbon is far larger than their landfill weight: by our factors, repairing a pair of headphones avoids about 4.7 kg CO₂e, while recycling them avoids under 0.5 kg. We measure success with the built-in ledger:
+Durable household items are thrown away while still fixable, because people lack a fast, trustworthy answer at the moment of disposal. Their embodied carbon is far larger than their landfill weight: by our factors, repairing a pair of headphones avoids about 4.7 kg CO₂e, while recycling them avoids under 0.5 kg. Today the ledger records each committed choice and its route, kg and CO₂e. The full set of success metrics we'd track:
 (1) the **diversion rate**, the share of analyzed items that avoid landfill (target over 70%);
 (2) the **up-hierarchy share**, how many commitments are repair or reuse rather than recycling;
 (3) **kg diverted and kg CO₂e avoided** per user per month;

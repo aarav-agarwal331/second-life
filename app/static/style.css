@@ -73,3 +73,5 @@ h1{font-weight:900;font-size:clamp(40px,6vw,64px)}
 @media(max-width:900px){.top{grid-template-columns:1fr}.work{grid-template-columns:1fr}.tag{max-width:460px}.ledger{grid-template-columns:1fr}}
 @media(max-width:520px){.totals{grid-template-columns:repeat(2,minmax(0,1fr))}.ledger ol{columns:1}.chart{grid-template-columns:max-content minmax(0,1fr) max-content;gap:6px 8px}.chart .k{font-size:14px}}
 [hidden]{display:none!important}
+
+.example.demo{background:#fff3c4;border-color:#c9a227;color:#5a4500;font-weight:500}

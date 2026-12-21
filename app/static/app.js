@@ -3,7 +3,9 @@ const $ = (id) => document.getElementById(id);
 const LABEL = { repair: "Repair", reuse: "Reuse", resell: "Resell", donate: "Donate", repurpose: "Repurpose", recycle: "Recycle", compost: "Compost", landfill: "Landfill" };
 let file = null;
 
+let isDemo = false;
 fetch("/api/health").then(r => r.json()).then(h => {
+  isDemo = h.provider === "demo";
   $("provider").textContent = h.provider === "demo" ? "Running in demo mode: answers are recorded samples." : `Analysis by ${h.provider}`;
 });
 
@@ -32,7 +34,9 @@ $("go").addEventListener("click", async () => {
 function el(tag, cls, text) { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
 
 function render({ diagnosis: d, impacts }, isExample) {
-  $("exampleNote").hidden = !isExample;
+  $("exampleNote").hidden = !(isExample || isDemo);
+  $("exampleNote").textContent = isExample ? "Example: what you'd see for a pair of cracked headphones." : "Demo mode: this is a recorded sample answer, not an analysis of your photo. Add a model (see README) for real results.";
+  $("exampleNote").classList.toggle("demo", !isExample && isDemo);
   $("item").textContent = d.item + (d.confidence < 0.6 ? " (best guess)" : "");
   $("condition").textContent = `${d.condition} Likely issue: ${d.likely_fault.toLowerCase()}. About ${d.est_weight_kg} kg.`;
   $("hazards").hidden = !d.hazards.length;

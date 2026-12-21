@@ -1,8 +1,8 @@
-# Second Life ♻️
+# Second Life
 
 **Snap the thing you're about to throw away. Second Life tells you the best way to keep it out of the landfill, and shows you the impact.**
 
-Built for Arbiter Hacks V1 — *Rethinking Waste* track.
+Built for Arbiter Hacks V1, *Rethinking Waste* track.
 
 ## The problem
 The US sends about 146 million tons of municipal waste to landfill every year, half of everything it throws out (US EPA, 2018 data). A lot of it is broken-but-fixable stuff: headphones with a cracked hinge, jeans with one tear, a lamp with a loose socket. People toss these things because the decision is hard in the moment. They don't know whether it can be fixed, how to fix it, which bin it goes in, or whether recycling it actually helps.
@@ -30,7 +30,7 @@ photo ──► vision model ──► Diagnosis (item, weight, materials, fault
   - **Claude** (`claude-opus-5-5`) when Anthropic credentials are present.
   - **Local Ollama vision model** (default `qwen2.5vl:7b`). It's free and private, and the photo never leaves your computer.
   - **Demo mode** with recorded sample answers, so the app always runs (for example, for judges without a key).
-- **Safety built in.** Hazard detection, and the model is told never to suggest opening sealed batteries.
+- **Safety.** Hazard detection, and the model is told never to suggest opening sealed batteries.
 
 ## Run it
 ```bash
